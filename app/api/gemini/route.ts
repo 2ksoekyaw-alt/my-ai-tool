@@ -14,9 +14,12 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "API Key is missing from Server Environment." }, { status: 500 });
     }
 
+    // route.ts ဖိုင်ထဲမှာ
+// ...
     const genAI = new GoogleGenerativeAI(apiKey);
-    // Stable Model ကို သုံးပါ
-    const model = genAI.getGenerativeModel({ model: "gemini-pro" }); 
+    // ⚠️ ပြင်ဆင်ချက်: gemini-pro အစား ရနိုင်ခြေအများဆုံး Model ကို ပြောင်းလိုက်သည်
+    const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" }); 
+    // ...
 
     const result = await model.generateContent(prompt);
     const response = await result.response;

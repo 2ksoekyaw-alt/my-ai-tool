@@ -10,7 +10,7 @@ export default function Home() {
   const generateContent = async () => {
     if (!inputText) return;
     setLoading(true);
-    setResult("");
+    setResult("");  
 
     try {
       // ကိုယ့်ရဲ့ Server Route ကို ခေါ်ပါမယ်
