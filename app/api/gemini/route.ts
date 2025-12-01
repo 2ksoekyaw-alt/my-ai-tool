@@ -13,9 +13,11 @@ export async function POST(req: Request) {
     // ⚠️ User ပေးသော Key ဖြင့် ချိတ်ဆက်ခြင်း
     const genAI = new GoogleGenerativeAI(apiKey);
     // route.ts ဖိုင်ထဲမှာ
+// route.ts ဖိုင်ထဲမှာ
 // ...
-// ⚠️ Model ကို အခမဲ့နှင့် အတည်တကျဆုံးဖြစ်သော gemini-1.0-pro သို့ ပြောင်းလိုက်ပါသည်
-const model = genAI.getGenerativeModel({ model: "gemini-1.0-pro" }); 
+// ⚠️ ဆရာတောင်းဆိုတဲ့ gemini-2.5-flash ကို ပြန်ပြောင်းပေးလိုက်ပါပြီ
+const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" }); 
+// ...
 // ... 
 
     // System Prompt ထည့်သွင်းခြင်း (မြန်မာစာ အရည်အသွေးအတွက်)
